@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@theme {
+  --color-adora-red: #a31f1f;
+  --color-adora-red-dark: #8a1a1a;
+  --color-adora-red-hover: #c02525;
+  --color-adora-dark: #1a1a1a;
+  --color-adora-topbar: #111111;
+  --color-adora-muted: #666666;
+  --color-adora-light: #f5f5f5;
+  --font-sans: "PT Sans", Arial, Helvetica, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
